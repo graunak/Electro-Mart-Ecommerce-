@@ -1,0 +1,398 @@
+/* Order Receipt Modal Styles */
+.receipt-modal {
+  max-width: 800px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.receipt-content {
+  background: white;
+  padding: 2rem;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Header */
+.receipt-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #333;
+}
+
+.receipt-logo h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.receipt-logo p {
+  font-size: 0.875rem;
+  color: #64748b;
+  margin: 0.25rem 0 0 0;
+}
+
+.receipt-order-info {
+  text-align: right;
+}
+
+.receipt-order-info h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+  margin-bottom: 0.5rem;
+}
+
+.receipt-order-info p {
+  font-size: 0.875rem;
+  color: #64748b;
+  margin: 0.25rem 0;
+}
+
+/* Sections */
+.receipt-section {
+  margin-bottom: 2rem;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #1e293b;
+  font-size: 1rem;
+}
+
+/* Shipping Address */
+.address-details {
+  background: #f8fafc;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #3b82f6;
+}
+
+.recipient-name {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #1e293b;
+  margin-bottom: 0.25rem;
+}
+
+.address {
+  color: #475569;
+  margin-bottom: 0.25rem;
+}
+
+.city-state {
+  color: #475569;
+  margin-bottom: 0.5rem;
+}
+
+.contact-info {
+  display: flex;
+  gap: 1rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+/* Order Items */
+.items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.receipt-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.item-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+.item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.item-details {
+  flex: 1;
+}
+
+.item-name {
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 0.25rem 0;
+  font-size: 0.95rem;
+}
+
+.item-quantity {
+  color: #64748b;
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.item-price {
+  text-align: right;
+}
+
+.price-per-unit {
+  color: #64748b;
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.total-price {
+  font-weight: 600;
+  color: #1e293b;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Price Breakdown */
+.price-breakdown {
+  background: #f8fafc;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #10b981;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  color: #475569;
+}
+
+.total-row {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #1e293b;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.total-amount {
+  color: #10b981;
+  font-size: 1.2rem;
+}
+
+.free-delivery {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.payment-info {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.payment-info p {
+  margin: 0.25rem 0;
+  font-size: 0.875rem;
+  color: #475569;
+}
+
+/* Footer */
+.receipt-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 2px solid #333;
+}
+
+.company-info h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 0.5rem 0;
+}
+
+.company-info p {
+  font-size: 0.875rem;
+  color: #64748b;
+  margin: 0.25rem 0;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
+}
+
+.thank-you {
+  text-align: right;
+}
+
+.thank-you h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #10b981;
+  margin: 0 0 0.5rem 0;
+}
+
+.thank-you p {
+  font-size: 0.875rem;
+  color: #64748b;
+  margin: 0.25rem 0;
+}
+
+.order-tracking {
+  font-family: monospace;
+  font-weight: 600;
+  color: #3b82f6;
+  margin-top: 0.5rem;
+}
+
+/* Barcode Section */
+.barcode-section {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.barcode-placeholder {
+  text-align: center;
+}
+
+.barcode-lines {
+  width: 200px;
+  height: 40px;
+  background: repeating-linear-gradient(
+    90deg,
+    #000 0px,
+    #000 2px,
+    #fff 2px,
+    #fff 4px
+  );
+  margin-bottom: 0.5rem;
+}
+
+.barcode-placeholder p {
+  font-family: monospace;
+  font-size: 0.875rem;
+  color: #64748b;
+  margin: 0;
+}
+
+/* Print Styles */
+@media print {
+  .receipt-modal {
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .receipt-content {
+    padding: 1rem;
+    font-size: 12px;
+  }
+
+  .receipt-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .receipt-order-info {
+    text-align: center;
+    margin-top: 1rem;
+  }
+
+  .receipt-footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .thank-you {
+    text-align: center;
+  }
+
+  /* Hide buttons when printing */
+  button {
+    display: none !important;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .receipt-modal {
+    max-width: 95vw;
+    margin: 1rem;
+  }
+
+  .receipt-content {
+    padding: 1rem;
+  }
+
+  .receipt-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .receipt-order-info {
+    text-align: center;
+  }
+
+  .receipt-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+  }
+
+  .item-price {
+    text-align: center;
+  }
+
+  .receipt-footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .thank-you {
+    text-align: center;
+  }
+
+  .contact-info {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .contact-details {
+    align-items: center;
+  }
+}

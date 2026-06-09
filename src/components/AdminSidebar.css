@@ -1,0 +1,81 @@
+.admin-sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background: #000;
+  color: #fff;
+  padding: 24px 0;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 100;
+}
+
+.admin-sidebar-brand {
+  font-size: 18px;
+  font-weight: 800;
+  padding: 0 24px;
+  margin-bottom: 8px;
+}
+
+.admin-sidebar-brand span {
+  font-weight: 300;
+  opacity: 0.7;
+}
+
+.admin-sidebar-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #666;
+  padding: 0 24px;
+  margin-bottom: 16px;
+}
+
+.admin-sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 24px;
+}
+
+.admin-sidebar-nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #999;
+  transition: all 0.2s;
+}
+
+.admin-sidebar-nav a:hover,
+.admin-sidebar-nav a.active {
+  color: #fff;
+  background: #1a1a1a;
+}
+
+.admin-sidebar-bottom {
+  position: absolute;
+  bottom: 24px;
+  left: 0;
+  right: 0;
+  padding: 0 24px;
+}
+
+.admin-sidebar-bottom button {
+  width: 100%;
+  padding: 10px;
+  background: #1a1a1a;
+  color: #fff;
+  border: 1px solid #333;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.admin-sidebar-bottom button:hover {
+  background: #222;
+}

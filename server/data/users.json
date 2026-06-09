@@ -1,0 +1,29 @@
+ [
+  {
+    "id": "admin",
+    "name": "Admin",
+    "email": "admin",
+    "password": "$2a$10$xGJ9Q7K5X8M9N3O2P1Q5R6S7T8U9V0W1X2Y3Z4A5B6C7D8E9F0G1H2",
+    "phone": "1234567890",
+    "role": "admin",
+    "createdAt": "2026-02-27T05:13:17.217Z"
+  },
+  {
+    "id": "1772169318350",
+    "name": "Hello",
+    "email": "hello@gmail.com",
+    "password": "$2a$10$vEl8NFUIj6tTwXJtJObD4us4lYizwvGbhgzSHy71Ym7Z8Xm7DG10y",
+    "phone": "",
+    "role": "user",
+    "createdAt": "2026-02-27T05:15:18.350Z"
+  },
+  {
+    "id": "1772169383914",
+    "name": "Admin",
+    "email": "tybca@gmail.com",
+    "password": "$2a$10$wb7uAFlb3qwOPlhQeUIa6./.7C6rjXX/n2IJ3s/FfvCHhcfT85tWC",
+    "phone": "",
+    "role": "admin",
+    "createdAt": "2026-02-27T05:16:23.914Z"
+  }
+]

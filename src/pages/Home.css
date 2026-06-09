@@ -1,0 +1,155 @@
+.home-hero {
+  background: #000;
+  color: #fff;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.home-hero h1 {
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-bottom: 16px;
+}
+
+.home-hero p {
+  font-size: 18px;
+  color: #999;
+  max-width: 600px;
+  margin: 0 auto 32px;
+}
+
+.home-hero-btn {
+  display: inline-block;
+  padding: 14px 40px;
+  background: #fff;
+  color: #000;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.home-hero-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.15);
+}
+
+.home-categories {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px;
+}
+
+.home-categories h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.home-categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.home-category-card {
+  background: #f8f8f8;
+  border-radius: 12px;
+  padding: 32px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: 1px solid #eee;
+}
+
+.home-category-card:hover {
+  background: #000;
+  color: #fff;
+  transform: translateY(-4px);
+}
+
+.home-category-icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.home-category-name {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.home-products {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px 60px;
+}
+
+.home-products h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.home-products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.home-features {
+  background: #f8f8f8;
+  padding: 60px 40px;
+}
+
+.home-features-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.home-feature {
+  text-align: center;
+  padding: 24px;
+}
+
+.home-feature-icon {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.home-feature h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.home-feature p {
+  font-size: 13px;
+  color: #888;
+}
+
+@media (max-width: 768px) {
+  .home-hero {
+    padding: 48px 16px;
+  }
+
+  .home-hero h1 {
+    font-size: 32px;
+  }
+
+  .home-categories-grid,
+  .home-products-grid,
+  .home-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-categories,
+  .home-products {
+    padding: 40px 16px;
+  }
+}

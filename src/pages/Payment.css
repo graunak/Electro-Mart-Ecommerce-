@@ -1,0 +1,415 @@
+.payment-page {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 40px;
+  min-height: 60vh;
+}
+
+.payment-page h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.payment-total {
+  font-size: 16px;
+  color: #888;
+  margin-bottom: 32px;
+}
+
+.payment-total span {
+  font-weight: 700;
+  color: #000;
+  font-size: 20px;
+}
+
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.payment-option:hover {
+  border-color: #ccc;
+}
+
+.payment-option.selected {
+  border-color: #000;
+  background: #fafafa;
+}
+
+.payment-option input[type="radio"] {
+  accent-color: #000;
+  width: 18px;
+  height: 18px;
+}
+
+.payment-fields {
+  padding: 24px;
+  background: #f8f8f8;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.payment-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.payment-field input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.payment-field input:focus {
+  border-color: #000;
+}
+
+.payment-card-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.payment-cod-msg {
+  padding: 24px;
+  background: #f8f8f8;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 24px;
+}
+
+.payment-cod-msg strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #000;
+  font-size: 16px;
+}
+
+.payment-btn {
+  width: 100%;
+  padding: 16px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.payment-btn:hover {
+  background: #222;
+}
+
+/* Coupon Section */
+.payment-coupon-section {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.payment-coupon-section h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.payment-coupon-input {
+  display: flex;
+  gap: 10px;
+}
+
+.payment-coupon-input input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.payment-coupon-input input:focus {
+  border-color: #000;
+}
+
+.payment-coupon-input input:disabled {
+  background: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.payment-coupon-input button {
+  padding: 12px 24px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.payment-coupon-input button:hover {
+  background: #222;
+}
+
+.payment-coupon-input button.disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+.coupon-error {
+  color: #d32f2f;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.coupon-success {
+  color: #388e3c;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.applied-coupon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #e8f5e9;
+  border: 1px solid #4caf50;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-top: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #2e7d32;
+}
+
+.remove-coupon {
+  background: none;
+  border: none;
+  color: #666;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 4px 8px;
+  line-height: 1;
+}
+
+.remove-coupon:hover {
+  color: #d32f2f;
+}
+
+/* Available Coupons */
+.available-coupons {
+  margin-bottom: 24px;
+}
+
+.available-coupons h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.coupons-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.coupon-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: #fff;
+  border: 1px dashed #999;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.coupon-card:hover {
+  border-color: #000;
+  background: #fafafa;
+}
+
+.coupon-code {
+  font-size: 13px;
+  font-weight: 700;
+  color: #000;
+}
+
+.coupon-desc {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Price Breakdown */
+.price-breakdown {
+  background: #fafafa;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.price-breakdown h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #333;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.price-row.discount {
+  color: #388e3c;
+  font-weight: 500;
+}
+
+.price-row.total {
+  padding-top: 16px;
+  margin-top: 8px;
+  border-top: 1px solid #e0e0e0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #000;
+}
+
+.price-row .free {
+  color: #388e3c;
+  font-weight: 600;
+}
+
+.price-savings {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  margin-top: 12px;
+  background: #e8f5e9;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+/* COD Note */
+.cod-note {
+  font-size: 12px;
+  color: #d32f2f;
+  margin-top: 12px;
+  font-style: italic;
+}
+
+/* Validation Error Styles */
+.required {
+  color: #d32f2f;
+}
+
+.field-error {
+  display: block;
+  color: #d32f2f;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.payment-field input.error {
+  border-color: #d32f2f;
+}
+
+.select-payment-msg {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  padding: 20px;
+}
+
+.payment-btn.disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+.payment-btn:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+.payment-option.error {
+  border-color: #d32f2f;
+}
+
+.payment-option-error {
+  color: #d32f2f;
+  font-size: 13px;
+  margin-top: -8px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+  .payment-page {
+    padding: 24px 16px;
+  }
+
+  .payment-card-row {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-coupon-input {
+    flex-direction: column;
+  }
+
+  .payment-coupon-input button {
+    width: 100%;
+  }
+
+  .coupons-list {
+    flex-direction: column;
+  }
+
+  .coupon-card {
+    width: 100%;
+  }
+}
